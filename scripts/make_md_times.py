@@ -20,18 +20,36 @@ def split_sent(line):
 def proc_md(in_file, out_file):
     print(in_file)
     lines = []
-    for line in open(in_file, "rt", encoding="utf-8").read().splitlines():
-        if line.startswith('**'):
-            if " Голуб" in line:
-                l = "**Е.Голуб:**"
-            elif " Щелин" in line:
-                l = "**П.Щелин:**"
-        elif not line:
-            l = '\n'
-        else:
-            l = split_sent(line) + '\n'
 
-        lines.append(l)
+    for line in open(in_file, "rt", encoding="utf-8").read().splitlines():
+
+        if line.startswith('**'):
+
+            if " Голуб" in line:
+                lines.append("**Е.Голуб:**")
+            elif " Евгений:**" in line:
+                lines.append("**Е.Голуб:**")
+            elif " Щелин" in line:
+                lines.append("**П.Щелин:**")
+            elif " Павел:**" in line:
+                lines.append("**П.Щелин:**")
+
+            items = line.split('** ')
+            if len(items) == 2:
+                lines.append('\n')
+                lines.append(split_sent(items[-1]) + '\n')
+
+        elif line.startswith('00:'):
+            if " Голуб" in line:
+                lines.append("\n**Е.Голуб:**\n")
+            elif " Щелин" in line:
+                lines.append("\n**П.Щелин:**\n")
+
+        elif not line:
+            lines.append('\n')
+
+        else:
+            lines.append(split_sent(line) + '\n')
 
     out_path = os.path.dirname(out_file)
     os.makedirs(out_path, exist_ok=True)
