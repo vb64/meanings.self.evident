@@ -12,6 +12,10 @@ all:
 
 md:
 	$(PYTHON) make_md.py
+
+md_times:
+	$(PYTHON) make_md_times.py
+
 docx:
 	$(PYTHON) to_docx.py
 
