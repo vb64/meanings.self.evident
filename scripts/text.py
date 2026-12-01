@@ -26,6 +26,7 @@ class Course:
     Tkachev = "Tkachev"
     Sputnik = "Sputnik"
     Latynina = "Latynina"
+    Rtvi = "rtvi"
 
 
 class Speak:
