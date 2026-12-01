@@ -112,6 +112,7 @@ MDATA = {
       ("2026_06_25", (Speak.Kniazev, Speak.Shchelin, Speak.Uralov, Speak.Kniazev, Speak.Chadaev, Speak.Uralov)),
       ("2026_07_30", (Speak.Shchelin, Speak.Chadaev, Speak.Shchelin, Speak.Chadaev, Speak.Uralov, Speak.Kniazev)),
       ("2026_09_17", (Speak.Chadaev, Speak.Shchelin, Speak.Uralov, Speak.Shchelin, Speak.Chadaev, Speak.Chadaev, Speak.Kniazev)),
+      # ("2026_11_19", (Speak.Chadaev, Speak.Shchelin, Speak.Uralov, Speak.Shchelin, Speak.Chadaev, Speak.Chadaev, Speak.Kniazev)),
   ],
   Course.Tkachev: [
       ("2025_12_13", (Speak.Shchelin, Speak.ATkachev)),
