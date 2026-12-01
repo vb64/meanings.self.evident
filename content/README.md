@@ -30,5 +30,5 @@
 - [ ] 00/04 [Эфиры на YouTube канале polit.world.](PolitWorld/README.md)
 - [ ] 00/05 Эфиры на [Радио Спутник](Sputnik/README.md)
 - [ ] 00/05 [Эфиры с Ю.Латыниной.](Latynina/README.md)
-- [ ] 00/01 [RTVI Новости.](rtvi/README.md)
+- [ ] 00/03 [RTVI Новости.](rtvi/README.md)
 - [ ] 00/26 [Отдельные беседы.](Singles/README.md)
