@@ -31,5 +31,5 @@
 - [ ] 00/05 Эфиры на [Радио Спутник](Sputnik/README.md)
 - [ ] 00/05 [Эфиры с Ю.Латыниной.](Latynina/README.md)
 - [ ] 00/03 [RTVI Новости.](rtvi/README.md)
-- [ ] 00/02 [Metametrica.](Metametrica/README.md)
+- [ ] 00/03 [Metametrica.](Metametrica/README.md)
 - [ ] 00/24 [Отдельные беседы.](Singles/README.md)

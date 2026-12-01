@@ -164,6 +164,9 @@ MDATA = {
       # ("2026_10_25", (Speak.Shchelin, Speak.VKuchushev)),
       # ("2026_11_15", (Speak.Shchelin, Speak.VKuchushev)),
   ],
+  Course.Metametrica: [
+      # ("2026_11_26", (Speak.Shchelin, Speak.NDanuk)),
+  ],
 }
 
 

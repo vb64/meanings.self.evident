@@ -27,6 +27,7 @@ class Course:
     Sputnik = "Sputnik"
     Latynina = "Latynina"
     Rtvi = "rtvi"
+    Metametrica = "Metametrica"
 
 
 class Speak:
@@ -93,6 +94,7 @@ class Speak:
     VKuchushev = "В.Кучушев"  # RTVI
     AFedorov = "А.Федоров"  # Предельный переход
     AMorozov = "А.Морозов"  # Предельный переход
+    NDanuk = "Н.Данюк"  # Metametrica
 
     ShchelinEn = "P.Shchelin"
     Rohlin = "R.Rohlin"
