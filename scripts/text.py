@@ -95,6 +95,9 @@ class Speak:
     AFedorov = "А.Федоров"  # Предельный переход
     AMorozov = "А.Морозов"  # Предельный переход
     NDanuk = "Н.Данюк"  # Metametrica
+    NRubnshtein = "Н.Рубштейн"
+    VKaryagin = "В.Карягин"
+    FKalacheva = "Ф.Калачева"
 
     ShchelinEn = "P.Shchelin"
     Rohlin = "R.Rohlin"
