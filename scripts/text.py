@@ -28,6 +28,7 @@ class Course:
     Latynina = "Latynina"
     Rtvi = "rtvi"
     Metametrica = "Metametrica"
+    Golub = "Golub"
 
 
 class Speak:

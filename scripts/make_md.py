@@ -21,6 +21,10 @@ MDATA = {
       ("Season06/vybor-benedikta", (Speak.Shchelin, Speak.Golub)),
       ("Season06/yazyk-vechnosti", (Speak.Shchelin, Speak.Golub)),
   ],
+  Course.Golub: [
+      # ("2026_10_28", (Speak.Shchelin, Speak.Golub)),
+      # ("2026_11_13", (Speak.Shchelin, Speak.Golub)),
+  ],
   Course.NamingTheSelfEvident: [
       ("2026_02_27", (Speak.ShchelinEn, Speak.Hall_J)),
       ("2026_02_28", (Speak.Hall_J, Speak.ShchelinEn)),
