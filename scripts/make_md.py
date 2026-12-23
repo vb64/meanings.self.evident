@@ -155,7 +155,7 @@ MDATA = {
   Course.Mash: [
       ("2026_05_21", (Speak.Izotov, Speak.Shchelin, Speak.OrlovSm)),
       ("2026_09_03", (Speak.Shchelin, Speak.Izotov, Speak.OrlovSm)),
-      # ("2026_10_26", (Speak.Shchelin, Speak.Izotov, Speak.OrlovSm)),
+      ("2026_10_26", (Speak.OrlovSm, Speak.Izotov, Speak.Shchelin)),
   ],
   Course.Sobolev: [
       ("2026_07_18", (Speak.Shchelin, Speak.Sobolev)),
