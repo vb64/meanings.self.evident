@@ -22,7 +22,7 @@ MDATA = {
       ("Season06/yazyk-vechnosti", (Speak.Shchelin, Speak.Golub)),
   ],
   Course.Golub: [
-      # ("2026_10_28", (Speak.Shchelin, Speak.Golub)),
+      ("2026_10_28", (Speak.Golub, Speak.Bondarenko, Speak.Shchelin)),
       # ("2026_11_13", (Speak.Shchelin, Speak.Golub)),
   ],
   Course.NamingTheSelfEvident: [
@@ -218,6 +218,7 @@ def main():
     podcast(Course.Sobolev)
     podcast(Course.Latynina)
     podcast(Course.Rtvi)
+    podcast(Course.Golub)
 
 
 if __name__ == '__main__':
