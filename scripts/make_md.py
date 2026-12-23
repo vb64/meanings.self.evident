@@ -138,7 +138,7 @@ MDATA = {
       ("2026_08_14", (Speak.Shchelin, Speak.ATkachev)),
       ("2026_08_21", (Speak.ATkachev, Speak.Shchelin)),
       ("2026_08_29", (Speak.ATkachev, Speak.Shchelin)),
-      # ("2026_10_23", (Speak.ATkachev, Speak.Shchelin)),
+      ("2026_10_23", (Speak.ATkachev, Speak.Shchelin)),
       # ("2026_10_30", (Speak.ATkachev, Speak.Shchelin)),
   ],
   Course.Sputnik: [
