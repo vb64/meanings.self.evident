@@ -93,7 +93,7 @@ MDATA = {
       ("2026_09_03", (Speak.Bondarenko, Speak.Shchelin, Speak.Golub)),
       ("2026_09_19", (Speak.Shchelin, Speak.AMorozov, Speak.AFedorov)),
       ("2026_11_01", (Speak.Shchelin, Speak.FKalacheva, Speak.VKaryagin)),
-      # ("2026_11_19", (Speak.Shchelin, Speak.NRubnshtein)),
+      ("2026_11_19", (Speak.NRubnshtein, Speak.Shchelin)),
   ],
   Course.Safarov: [
       ("2025_12_23", (Speak.Shchelin, Speak.RSafarov)),
