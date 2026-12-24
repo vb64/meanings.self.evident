@@ -60,7 +60,7 @@ MDATA = {
       ("2026_08_18", (Speak.Shelest, Speak.Shchelin)),
       ("2026_09_07", (Speak.Shchelin, Speak.Shelest)),
       ("2026_10_12", (Speak.Shelest, Speak.Shchelin)),
-      # ("2026_11_09", (Speak.Shchelin, Speak.Shelest)),
+      ("2026_11_09", (Speak.Shelest, Speak.Shchelin)),
   ],
   Course.Dudnik: [
       ("2025_12_19", (Speak.Shchelin, Speak.Dudnik)),
