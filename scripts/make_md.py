@@ -23,7 +23,7 @@ MDATA = {
   ],
   Course.Golub: [
       ("2026_10_28", (Speak.Golub, Speak.Bondarenko, Speak.Shchelin)),
-      # ("2026_11_13", (Speak.Shchelin, Speak.Golub)),
+      ("2026_11_13", (Speak.Golub, Speak.Shchelin)),
   ],
   Course.NamingTheSelfEvident: [
       ("2026_02_27", (Speak.ShchelinEn, Speak.Hall_J)),
