@@ -171,7 +171,7 @@ MDATA = {
       ("2026_11_15", (Speak.VKuchushev, Speak.Shchelin)),
   ],
   Course.Metametrica: [
-      # ("2026_11_26", (Speak.Shchelin, Speak.NDanuk)),
+      ("2026_11_26", (Speak.Shchelin, Speak.NDanuk)),
   ],
 }
 
@@ -218,6 +218,7 @@ def main():
     podcast(Course.Latynina)
     podcast(Course.Rtvi)
     podcast(Course.Golub)
+    podcast(Course.Metametrica)
 
 
 if __name__ == '__main__':
