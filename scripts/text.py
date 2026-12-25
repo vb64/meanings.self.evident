@@ -29,7 +29,7 @@ class Course:
     Rtvi = "rtvi"
     Metametrica = "Metametrica"
     Golub = "Golub"
-
+    Avrora = "Avrora"
 
 class Speak:
     Shchelin = "П.Щелин"
@@ -99,6 +99,7 @@ class Speak:
     NRubnshtein = "Н.Рубштейн"
     VKaryagin = "В.Карягин"
     FKalacheva = "Ф.Калачева"
+    STsvetaev = "С.Цветаев"
 
     ShchelinEn = "P.Shchelin"
     Rohlin = "R.Rohlin"

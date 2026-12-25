@@ -33,4 +33,5 @@
 - [ ] 00/03 [RTVI Новости.](rtvi/README.md)
 - [ ] 00/03 [Metametrica.](Metametrica/README.md)
 - [ ] 00/03 [Е.Голуб](Golub/README.md)
-- [ ] 01/28 [Отдельные беседы.](Singles/README.md)
+- [ ] 00/03 [Радио Аврора](Avrora/README.md)
+- [ ] 01/25 [Отдельные беседы.](Singles/README.md)

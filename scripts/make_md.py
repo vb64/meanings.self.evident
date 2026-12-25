@@ -88,7 +88,6 @@ MDATA = {
       ("2026_03_18", (Speak.Shchelin, Speak.DZlobin)),
       ("2026_04_30", (Speak.Shchelin, Speak.APivovarov)),
       ("2026_06_15", (Speak.Shchelin, Speak.APredelin)),
-      ("2026_06_26", (Speak.Shchelin, Speak.FBirukov)),
       ("2026_06_27", (Speak.Shchelin, Speak.NArtemieva)),
       ("2026_07_10", (Speak.Shchelin, Speak.ABabaev)),
       ("2026_09_03", (Speak.Bondarenko, Speak.Shchelin, Speak.Golub)),
@@ -174,6 +173,10 @@ MDATA = {
   Course.Metametrica: [
       ("2026_11_26", (Speak.Shchelin, Speak.NDanuk)),
   ],
+  Course.Avrora: [
+      ("2026_06_26", (Speak.Shchelin, Speak.FBirukov)),
+      ("2026_12_01", (Speak.FBirukov, Speak.STsvetaev, Speak.Shchelin)),
+  ],
 }
 
 
@@ -220,6 +223,7 @@ def main():
     podcast(Course.Rtvi)
     podcast(Course.Golub)
     podcast(Course.Metametrica)
+    podcast(Course.Avrora)
 
 
 if __name__ == '__main__':
