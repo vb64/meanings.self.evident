@@ -1,0 +1,33 @@
+# Файл описания звдач. Кодировка utf-8.
+# Пути указываются относительно текущего каталога
+
+# каталог с исходными файлами
+inbound = "inbound"
+# каталог для сохранения выходных файлов
+outbound = "outbound"
+# каталог с файлами моделей
+models = "models"
+
+# список файлов для обработки
+files = [
+# закончено 25.12.2026
+#  ["2026_10_12.mp3", "ru", "2", "0.5"],  # shelest https://www.youtube.com/watch?v=MJyz16Wo7u4
+#  ["2026_10_19.mp3", "ru", "2", "0.5"],  # latynin https://www.youtube.com/watch?v=0da792v20w0
+#  ["2026_10_20.mp3", "ru", "2", "0.5"],  # safarov https://www.youtube.com/watch?v=HQuD_s3mboA
+#  ["2026_10_23.mp3", "ru", "2", "0.5"],  # tkachev https://www.youtube.com/watch?v=0KVIer7gQJg
+#  ["2026_10_25.mp3", "ru", "2", "0.5"],  # rtvi https://www.youtube.com/watch?v=f-unuaW6QzA
+#  ["2026_10_26.mp3", "ru", "3", "0.5"],  # room https://www.youtube.com/watch?v=w0qlo_6LYyE
+#  ["2026_10_28.mp3", "ru", "3", "0.5"],  # golub https://www.youtube.com/watch?v=gXVV52iywNs
+#  ["2026_10_30.mp3", "ru", "2", "0.5"],  # tkachev https://www.youtube.com/watch?v=7FLWxxtIt9s
+#  ["2026_11_01.mp3", "ru", "3", "0.5"],  # puhtica https://www.youtube.com/watch?v=5LUNfxUL4N8
+#  ["2026_11_09.mp3", "ru", "2", "0.5"],  # shelest https://www.youtube.com/watch?v=NMZjprXJ8TA
+#  ["2026_11_13.mp3", "ru", "2", "0.5"],  # golub https://www.youtube.com/live/4WAfc00Zp3I
+#  ["2026_11_15.mp3", "ru", "2", "0.5"],  # rtvi https://www.youtube.com/watch?v=cQ6SmyCO5VM
+#  ["2026_11_19.mp3", "ru", "2", "0.5"],  # rubinshtein https://www.youtube.com/watch?v=JynMvYCIwWQ
+#  ["2026_11_19_uralov.m4a", "ru", "4", "0.5"],  # uralov https://www.youtube.com/watch?v=ghd6QgznO8I
+#  ["2026_11_25.mp3", "ru", "2", "0.5"],  # safarov https://www.youtube.com/watch?v=VKyuiighWXw
+#  ["2026_11_26.mp3", "ru", "2", "0.5"],  # metametrica https://www.youtube.com/watch?v=ksfp7bXVY_E
+#  ["2026_11_27.mp3", "ru", "2", "0.5"],  # dudnik https://www.youtube.com/watch?v=OK1QPEryY3o
+#  ["2026_12_01.mp3", "ru", "3", "0.5"],  # avrora https://www.youtube.com/watch?v=sa1mgZfUia4
+#  ["2026_12_02.mp3", "ru", "2", "0.5"],  # golub https://www.youtube.com/watch?v=USFdYVhRi9E
+]

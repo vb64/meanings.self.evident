@@ -21,6 +21,11 @@ MDATA = {
       ("Season06/vybor-benedikta", (Speak.Shchelin, Speak.Golub)),
       ("Season06/yazyk-vechnosti", (Speak.Shchelin, Speak.Golub)),
   ],
+  Course.Golub: [
+      ("2026_10_28", (Speak.Golub, Speak.Bondarenko, Speak.Shchelin)),
+      ("2026_11_13", (Speak.Golub, Speak.Shchelin)),
+      ("2026_12_02", (Speak.Shchelin, Speak.Golub)),
+  ],
   Course.NamingTheSelfEvident: [
       ("2026_02_27", (Speak.ShchelinEn, Speak.Hall_J)),
       ("2026_02_28", (Speak.Hall_J, Speak.ShchelinEn)),
@@ -55,6 +60,8 @@ MDATA = {
       ("2026_07_13", (Speak.Shelest, Speak.Shchelin)),
       ("2026_08_18", (Speak.Shelest, Speak.Shchelin)),
       ("2026_09_07", (Speak.Shchelin, Speak.Shelest)),
+      ("2026_10_12", (Speak.Shelest, Speak.Shchelin)),
+      ("2026_11_09", (Speak.Shelest, Speak.Shchelin)),
   ],
   Course.Dudnik: [
       ("2025_12_19", (Speak.Shchelin, Speak.Dudnik)),
@@ -65,6 +72,7 @@ MDATA = {
       ("2026_05_29", (Speak.Shchelin, Speak.Dudnik)),
       ("2026_07_08", (Speak.Shchelin, Speak.Dudnik)),
       ("2026_08_15", (Speak.Shchelin, Speak.Dudnik)),
+      ("2026_11_27", (Speak.Dudnik, Speak.Shchelin)),
   ],
   Course.Panchenko: [
       ("2025_12_04_1", (Speak.Panchenko, Speak.Shchelin)),
@@ -80,12 +88,12 @@ MDATA = {
       ("2026_03_18", (Speak.Shchelin, Speak.DZlobin)),
       ("2026_04_30", (Speak.Shchelin, Speak.APivovarov)),
       ("2026_06_15", (Speak.Shchelin, Speak.APredelin)),
-      ("2026_06_26", (Speak.Shchelin, Speak.FBirukov)),
       ("2026_06_27", (Speak.Shchelin, Speak.NArtemieva)),
       ("2026_07_10", (Speak.Shchelin, Speak.ABabaev)),
       ("2026_09_03", (Speak.Bondarenko, Speak.Shchelin, Speak.Golub)),
-      ("2026_09_08", (Speak.Shchelin, Speak.VKuchushev)),
       ("2026_09_19", (Speak.Shchelin, Speak.AMorozov, Speak.AFedorov)),
+      ("2026_11_01", (Speak.Shchelin, Speak.FKalacheva, Speak.VKaryagin)),
+      ("2026_11_19", (Speak.NRubnshtein, Speak.Shchelin)),
   ],
   Course.Safarov: [
       ("2025_12_23", (Speak.Shchelin, Speak.RSafarov)),
@@ -98,6 +106,8 @@ MDATA = {
       ("2026_07_01", (Speak.Shchelin, Speak.RSafarov)),
       ("2026_07_29", (Speak.Shchelin, Speak.RSafarov)),
       ("2026_08_25", (Speak.Shchelin, Speak.RSafarov)),
+      ("2026_10_20", (Speak.RSafarov, Speak.Shchelin)),
+      ("2026_11_25", (Speak.RSafarov, Speak.Shchelin)),
   ],
   Course.Uralov: [
       ("2026_01_15", (Speak.Kniazev, Speak.Chadaev, Speak.Shchelin, Speak.Shchelin, Speak.Chadaev, Speak.Uralov)),
@@ -108,6 +118,7 @@ MDATA = {
       ("2026_06_25", (Speak.Kniazev, Speak.Shchelin, Speak.Uralov, Speak.Kniazev, Speak.Chadaev, Speak.Uralov)),
       ("2026_07_30", (Speak.Shchelin, Speak.Chadaev, Speak.Shchelin, Speak.Chadaev, Speak.Uralov, Speak.Kniazev)),
       ("2026_09_17", (Speak.Chadaev, Speak.Shchelin, Speak.Uralov, Speak.Shchelin, Speak.Chadaev, Speak.Chadaev, Speak.Kniazev)),
+      ("2026_11_19", (Speak.Kniazev, Speak.Chadaev, Speak.Uralov, Speak.Shchelin)),
   ],
   Course.Tkachev: [
       ("2025_12_13", (Speak.Shchelin, Speak.ATkachev)),
@@ -126,6 +137,8 @@ MDATA = {
       ("2026_08_14", (Speak.Shchelin, Speak.ATkachev)),
       ("2026_08_21", (Speak.ATkachev, Speak.Shchelin)),
       ("2026_08_29", (Speak.ATkachev, Speak.Shchelin)),
+      ("2026_10_23", (Speak.ATkachev, Speak.Shchelin)),
+      ("2026_10_30", (Speak.ATkachev, Speak.Shchelin)),
   ],
   Course.Sputnik: [
       ("2025_12_14", (Speak.Shchelin, Speak.POstrovsky, Speak.PUvarova)),
@@ -141,6 +154,7 @@ MDATA = {
   Course.Mash: [
       ("2026_05_21", (Speak.Izotov, Speak.Shchelin, Speak.OrlovSm)),
       ("2026_09_03", (Speak.Shchelin, Speak.Izotov, Speak.OrlovSm)),
+      ("2026_10_26", (Speak.OrlovSm, Speak.Izotov, Speak.Shchelin)),
   ],
   Course.Sobolev: [
       ("2026_07_18", (Speak.Shchelin, Speak.Sobolev)),
@@ -149,6 +163,19 @@ MDATA = {
       ("2026_01_25", (Speak.Shchelin, Speak.Latynina)),
       ("2026_06_03", (Speak.Shchelin, Speak.Latynina)),
       ("2026_07_27", (Speak.Shchelin, Speak.Latynina)),
+      ("2026_10_19", (Speak.Latynina, Speak.Shchelin)),
+  ],
+  Course.Rtvi: [
+      ("2026_09_08", (Speak.Shchelin, Speak.VKuchushev)),
+      ("2026_10_25", (Speak.VKuchushev, Speak.Shchelin)),
+      ("2026_11_15", (Speak.VKuchushev, Speak.Shchelin)),
+  ],
+  Course.Metametrica: [
+      ("2026_11_26", (Speak.Shchelin, Speak.NDanuk)),
+  ],
+  Course.Avrora: [
+      ("2026_06_26", (Speak.Shchelin, Speak.FBirukov)),
+      ("2026_12_01", (Speak.FBirukov, Speak.STsvetaev, Speak.Shchelin)),
   ],
 }
 
@@ -193,6 +220,10 @@ def main():
     podcast(Course.Mash)
     podcast(Course.Sobolev)
     podcast(Course.Latynina)
+    podcast(Course.Rtvi)
+    podcast(Course.Golub)
+    podcast(Course.Metametrica)
+    podcast(Course.Avrora)
 
 
 if __name__ == '__main__':

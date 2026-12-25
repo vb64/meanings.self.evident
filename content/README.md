@@ -13,21 +13,25 @@
 - [ ] 00/09 [Videos with English Speaking guests.](English/README.md)
 - [ ] 00/03 [Архетипы США.](Usa/README.md)
 - [ ] 01/09 [Эфиры с Алексеем Черновым.](Chernov/README.md) "По следам Пеликана".
-- [ ] 00/16 Протоиерей [Андрей Ткачёв.](Tkachev/README.md)
+- [ ] 00/18 Протоиерей [Андрей Ткачёв.](Tkachev/README.md)
 - [ ] 00/04 [Беседы с Андреем Баумейстером.](Baumeister/README.md)
-- [ ] 00/05 [Mash Room](Mash/README.md). Не выходя из комнаты.
+- [ ] 00/06 [Mash Room](Mash/README.md). Не выходя из комнаты.
 - [ ] 00/15 [Беседы с Алексеем Арестовичем](Arestovich/README.md)
 - [ ] 00/10 Эфиры на канале [ПАНЧЕНКО](Panchenko/README.md).
-- [ ] 00/20 [Эфиры с Чадаевым и Ураловым.](Uralov/README.md) "Чистота Понимания".
+- [ ] 00/21 [Эфиры с Чадаевым и Ураловым.](Uralov/README.md) "Чистота Понимания".
 - [ ] 00/03 [Беседы с Николаем Чернобаевым.](Chernobaev/README.md)
-- [ ] 00/63 [Эфиры с А.Шелестом](Shelest/README.md).
-- [ ] 00/32 [Эфиры с С.Дудником](Dudnik/README.md).
-- [ ] 00/13 [Геополитбюро. Руслан Сафаров.](Safarov/README.md).
+- [ ] 00/65 [Эфиры с А.Шелестом](Shelest/README.md).
+- [ ] 00/33 [Эфиры с С.Дудником](Dudnik/README.md).
+- [ ] 00/15 [Геополитбюро. Руслан Сафаров.](Safarov/README.md).
 - [ ] 00/34 [Александр Бобылев и НАРОД.](Bobileff/README.md)
 - [ ] 00/04 [Беседы с Романом Химичем.](Khimich/README.md)
 - [ ] 00/10 [Камиль Аскерханов.](Mnenie/README.md) YouTube канал "Мнение".
 - [ ] 00/04 [Эфиры на YouTube канале SOBOLEV.](Sobolev/README.md)
 - [ ] 00/04 [Эфиры на YouTube канале polit.world.](PolitWorld/README.md)
 - [ ] 00/05 Эфиры на [Радио Спутник](Sputnik/README.md)
-- [ ] 00/04 [Эфиры с Ю.Латыниной.](Latynina/README.md)
-- [ ] 00/27 [Отдельные беседы.](Singles/README.md)
+- [ ] 00/05 [Эфиры с Ю.Латыниной.](Latynina/README.md)
+- [ ] 00/03 [RTVI Новости.](rtvi/README.md)
+- [ ] 00/03 [Metametrica.](Metametrica/README.md)
+- [ ] 00/03 [Е.Голуб](Golub/README.md)
+- [ ] 00/03 [Радио Аврора](Avrora/README.md)
+- [ ] 01/25 [Отдельные беседы.](Singles/README.md)
