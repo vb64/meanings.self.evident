@@ -10,6 +10,15 @@ models = "models"
 
 # список файлов для обработки
 files = [
+# декабрь 2026
+  ["2026_12_04.m4a", "ru", "2", "0.5"],  # tkachev https://www.youtube.com/watch?v=KLEGKZqj6J0
+  ["2026_12_08.m4a", "ru", "2", "0.5"],  # shelest https://www.youtube.com/watch?v=mg7HeuxRhI4
+  ["2026_12_11.m4a", "ru", "2", "0.5"],  # tkachev https://youtu.be/X5WVSZD6ekg
+  ["2026_12_15.mp3", "ru", "3", "0.5"],  # ostrovsky https://t.me/common_sen/990
+  ["2026_12_18.m4a", "ru", "2", "0.5"],  # tkachev https://youtu.be/NPPqh2v2UxM
+  ["2026_12_20.mp3", "ru", "2", "0.5"],  # rtvi https://www.youtube.com/watch?v=xqlSqSGaxoY
+  ["2026_12_21.m4a", "ru", "3", "0.5"],  # savateev https://youtu.be/rvx0fgqZ8no
+
 # закончено 25.12.2026
 #  ["2026_10_12.mp3", "ru", "2", "0.5"],  # shelest https://www.youtube.com/watch?v=MJyz16Wo7u4
 #  ["2026_10_19.mp3", "ru", "2", "0.5"],  # latynin https://www.youtube.com/watch?v=0da792v20w0
@@ -30,13 +39,4 @@ files = [
 #  ["2026_11_27.mp3", "ru", "2", "0.5"],  # dudnik https://www.youtube.com/watch?v=OK1QPEryY3o
 #  ["2026_12_01.mp3", "ru", "3", "0.5"],  # avrora https://www.youtube.com/watch?v=sa1mgZfUia4
 #  ["2026_12_02.mp3", "ru", "2", "0.5"],  # golub https://www.youtube.com/watch?v=USFdYVhRi9E
-
-# декабрь 2026
-  ["2026_12_04.m4a", "ru", "2", "0.5"],  # tkachev https://www.youtube.com/watch?v=KLEGKZqj6J0
-  ["2026_12_08.m4a", "ru", "2", "0.5"],  # shelest https://www.youtube.com/watch?v=mg7HeuxRhI4
-  ["2026_12_11.m4a", "ru", "2", "0.5"],  # tkachev https://youtu.be/X5WVSZD6ekg
-  ["2026_12_15.mp3", "ru", "3", "0.5"],  # ostrovsky https://t.me/common_sen/990
-  ["2026_12_18.m4a", "ru", "2", "0.5"],  # tkachev https://youtu.be/NPPqh2v2UxM
-  ["2026_12_20.mp3", "ru", "2", "0.5"],  # rtvi https://www.youtube.com/watch?v=xqlSqSGaxoY
-  ["2026_12_21.m4a", "ru", "3", "0.5"],  # savateev https://youtu.be/rvx0fgqZ8no
 ]
