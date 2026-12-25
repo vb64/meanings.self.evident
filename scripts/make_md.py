@@ -142,6 +142,9 @@ MDATA = {
       ("2026_08_29", (Speak.ATkachev, Speak.Shchelin)),
       ("2026_10_23", (Speak.ATkachev, Speak.Shchelin)),
       ("2026_10_30", (Speak.ATkachev, Speak.Shchelin)),
+      # ("2026_12_04", (Speak.ATkachev, Speak.Shchelin)),
+      # ("2026_12_11", (Speak.ATkachev, Speak.Shchelin)),
+      # ("2026_12_18", (Speak.ATkachev, Speak.Shchelin)),
   ],
   Course.Sputnik: [
       ("2025_12_14", (Speak.Shchelin, Speak.POstrovsky, Speak.PUvarova)),
