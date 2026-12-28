@@ -25,6 +25,8 @@ MDATA = {
       ("2026_10_28", (Speak.Golub, Speak.Bondarenko, Speak.Shchelin)),
       ("2026_11_13", (Speak.Golub, Speak.Shchelin)),
       ("2026_12_02", (Speak.Shchelin, Speak.Golub)),
+      ("2026_12_15", (Speak.Golub, Speak.POstrovsky, Speak.Shchelin)),
+      ("2026_12_21", (Speak.Shchelin, Speak.ASavateev, Speak.Golub)),
   ],
   Course.NamingTheSelfEvident: [
       ("2026_02_27", (Speak.ShchelinEn, Speak.Hall_J)),
@@ -62,6 +64,7 @@ MDATA = {
       ("2026_09_07", (Speak.Shchelin, Speak.Shelest)),
       ("2026_10_12", (Speak.Shelest, Speak.Shchelin)),
       ("2026_11_09", (Speak.Shelest, Speak.Shchelin)),
+      ("2026_12_08", (Speak.Shelest, Speak.Shchelin)),
   ],
   Course.Dudnik: [
       ("2025_12_19", (Speak.Shchelin, Speak.Dudnik)),
@@ -139,6 +142,9 @@ MDATA = {
       ("2026_08_29", (Speak.ATkachev, Speak.Shchelin)),
       ("2026_10_23", (Speak.ATkachev, Speak.Shchelin)),
       ("2026_10_30", (Speak.ATkachev, Speak.Shchelin)),
+      ("2026_12_04", (Speak.ATkachev, Speak.Shchelin)),
+      ("2026_12_11", (Speak.ATkachev, Speak.Shchelin)),
+      ("2026_12_18", (Speak.ATkachev, Speak.Shchelin)),
   ],
   Course.Sputnik: [
       ("2025_12_14", (Speak.Shchelin, Speak.POstrovsky, Speak.PUvarova)),
@@ -169,6 +175,7 @@ MDATA = {
       ("2026_09_08", (Speak.Shchelin, Speak.VKuchushev)),
       ("2026_10_25", (Speak.VKuchushev, Speak.Shchelin)),
       ("2026_11_15", (Speak.VKuchushev, Speak.Shchelin)),
+      ("2026_12_20", (Speak.VKuchushev, Speak.Shchelin)),
   ],
   Course.Metametrica: [
       ("2026_11_26", (Speak.Shchelin, Speak.NDanuk)),

@@ -31,6 +31,7 @@ class Course:
     Golub = "Golub"
     Avrora = "Avrora"
 
+
 class Speak:
     Shchelin = "П.Щелин"
     Ads = "Реклама"
@@ -100,6 +101,7 @@ class Speak:
     VKaryagin = "В.Карягин"
     FKalacheva = "Ф.Калачева"
     STsvetaev = "С.Цветаев"
+    ASavateev = "А.Саватеев"
 
     ShchelinEn = "P.Shchelin"
     Rohlin = "R.Rohlin"
