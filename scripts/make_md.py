@@ -20,8 +20,8 @@ MDATA = {
       ("Season06/family", (Speak.Golub, Speak.Shchelin)),
       ("Season06/vybor-benedikta", (Speak.Shchelin, Speak.Golub)),
       ("Season06/yazyk-vechnosti", (Speak.Shchelin, Speak.Golub)),
+      ("Season07/mnogogreshnyi", (Speak.Golub, Speak.Shchelin)),
       # ("Season07/turetskyi-fortel", (Speak.Golub, Speak.Shchelin)),
-      # ("Season07/mnogogreshnyi", (Speak.Golub, Speak.Shchelin)),
   ],
   Course.Golub: [
       ("2026_10_28", (Speak.Golub, Speak.Bondarenko, Speak.Shchelin)),
