@@ -10,6 +10,10 @@ models = "models"
 
 # список файлов для обработки
 files = [
+# подкаст декабрь 2026
+  ["mnogogreshnyi.mp3", "ru", "2", "0.5"],
+  ["turetskyi-fortel.mp3", "ru", "2", "0.5"],
+
 # декабрь 2026
 #  ["2026_12_04.m4a", "ru", "2", "0.5"],  # tkachev https://www.youtube.com/watch?v=KLEGKZqj6J0
 #  ["2026_12_08.m4a", "ru", "2", "0.5"],  # shelest https://www.youtube.com/watch?v=mg7HeuxRhI4

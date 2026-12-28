@@ -9,6 +9,8 @@ MDATA = {
       "Season07/na-panov-ne-nadejtes",
       "Season07/petr-mogyla",
       "Season07/tragicheskii-getman",
+      "Season07/knyazhestvo",
+      "Season07/vera-ili",
   ],
 }
 
