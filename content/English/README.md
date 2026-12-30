@@ -11,3 +11,8 @@ Playlist [Videos with English Speaking guests](https://www.youtube.com/playlist?
 - [ ] [Metacrisis. Interview with Jordan Hall @JordanGreenhall](2025_01_20.md) Jan 20, 2025
 - [ ] [On Fasts and Feasts. Conversation with John Heers @heavythingslightly](2025_03_21.md) March 21, 2025
 - [ ] [Civilization as Liturgy. Interview with Jordan Hall @JordanGreenhall](2025_06_02.md) Jun 02, 2025
+- [ ] [Where are Gods - The Odyssey - with Jonathan Pageau](2026_09_08.md) Sep 08, 2026
+- [ ] [The Collapse of The World War II Consensus - with Jonathan Pageau](2026_09_09.md) Sep 09, 2026
+- [ ] [The Closed Sky - The Odyssey - with Annie Crawford](2026_09_16.md) Sep 16, 2026
+- [ ] [AI, Transhumanism and the Land of Noah - with Jonathan Pageau and Aram Pakhchanian](2026_11_24.md) Nov 24, 2026
+- [ ] [What Does Neutrality Really Mean? - with Pascal Lottaz](2026_12_13.md) Dec 13, 2026
