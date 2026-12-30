@@ -34,4 +34,5 @@
 - [ ] 00/03 [Metametrica.](Metametrica/README.md)
 - [ ] 00/06 [Е.Голуб](Golub/README.md)
 - [ ] 00/03 [Радио Аврора](Avrora/README.md)
+- [ ] 00/08 [Applied Demonology](AppliedDemonology/README.md)
 - [ ] 01/25 [Отдельные беседы.](Singles/README.md)
