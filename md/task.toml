@@ -10,6 +10,40 @@ models = "models"
 
 # список файлов для обработки
 files = [
+  ["Applied Demonology - White Masons - with Jay Dyer.m4a", "en", "2", "0.5"], # Jay Dyer 2026_10_14 https://www.youtube.com/watch?v=y4fuLUiUScE
+  ["Applied Demonology - Rhodesian Knights - with Jay Dyer.m4a", "en", "2", "0.5"], # Jay Dyer 2026_10_19 https://www.youtube.com/watch?v=B4cNhgPwgP4
+  ["Applied Demonology - The Fabians - with Jay Dyer.m4a", "en", "2", "0.5"], # Jay Dyer 2026_10_28 https://www.youtube.com/watch?v=D2lDtwZVCAw
+  ["Applied Demonology - The Technocrats - with Jay Dyer.m4a", "en", "2", "0.5"], # Jay Dyer 2026_10_31 https://www.youtube.com/watch?v=NgFVWC2oFJI
+  ["Applied Demonology - Vatican - with Jay Dyer.m4a", "en", "2", "0.5"], # Jay Dyer 2026_11_11 https://www.youtube.com/watch?v=qZk3qgy4rfA
+  ["Applied Demonology - Zionists - with Jay Dyer.m4a", "en", "2", "0.5"], # Jay Dyer 2026_11_19 https://www.youtube.com/watch?v=5fDM7lmw0G0
+  ["Applied Demonology - Neocons - with Jay Dyer.m4a", "en", "2", "0.5"], # Jay Dyer 2026_12_01 https://www.youtube.com/watch?v=e0qFHp--rJU
+  ["Applied Demonology - Locals - with Jay Dyer.m4a", "en", "2", "0.5"], # Jay Dyer 2026_12_07 https://www.youtube.com/watch?v=joxbFkAkF9I
+
+  ["Gnostic_Civilization_Episode_I_The_World_is_Broken_with_Jordan_Hall.m4a", "en", "2", "0.5"],  # Jordan Hall 2026_09_08_0 https://www.youtube.com/watch?v=HX0tAj4bxXU
+  ["Gnostic_Civilization_Episode_II_Reason_As_Salvation_with_Jordan.m4a", "en", "2", "0.5"],  # Jordan Hall 2026_09_08_1 https://www.youtube.com/watch?v=oh0BkSw2OZ4
+  ["Gnostic_Civilization_Episode_III_Knowledge_As_Power_with_Jor.m4a", "en", "2", "0.5"],  # Jordan Hall 2026_09_08_2 https://www.youtube.com/watch?v=zpHCns-5Smg
+  ["Gnostic_Civilization_Episode_IV_The_Deal_with_Jordan_Hall.m4a", "en", "2", "0.5"],  # Jordan Hall 2026_09_08_3 https://www.youtube.com/watch?v=pfQfPCiBBww
+  ["Gnostic_Civilization_Episode_V_Will_As_Self_with_Jordan_Hall.m4a", "en", "2", "0.5"],  # Jordan Hall 2026_09_08_4 https://www.youtube.com/watch?v=ciievvleCNw
+  ["Gnostic_Civilization_Episode_VI_The_As_If_Simulation_with_J.m4a", "en", "2", "0.5"],  # Jordan Hall 2026_09_08_5 https://www.youtube.com/watch?v=oU85dolL50c
+  ["Gnostic_Civilization_Episode_VII_Violence,_Leviathan,_Revolution.m4a", "en", "2", "0.5"],  # Jordan Hall 2026_09_08_6 https://www.youtube.com/watch?v=YDL9vv4sEfU
+
+  ["Powers_&_Principalities_Part1_The_Meeting_with_Jay_Dyer.m4a", "en", "2", "0.5"], # Jay Dyer 2026_09_12 https://www.youtube.com/watch?v=27ChvgVOexY
+  ["Powers_Principalities_Part2_National_Suicide_with_Jay_Dyer.m4a", "en", "2", "0.5"], # Jay Dyer 2026_09_18 https://www.youtube.com/watch?v=Cw4zJSk0jQk
+  ["Powers_Principalities_Part3_We_the_People_with_Jay_Dyer.m4a", "en", "2", "0.5"], # Jay Dyer 2026_09_25 https://www.youtube.com/watch?v=FV_lEENhh5w
+  ["Powers_Principalities_Part4_There_is_no_America_with_Jay_D.m4a", "en", "2", "0.5"], # Jay Dyer 2026_10_03 https://www.youtube.com/watch?v=Z4gxyQGxv0c 
+
+  ["Universal Table -  The Hidden Medicine - with John Heers.m4a", "en", "2", "0.5"], # John Heers 2026_09_17 https://www.youtube.com/watch?v=h41LoICGOiY 
+  ["Universal Table - The Spirit of Supra - with John Heers.m4a", "en", "2", "0.5"], # John Heers 2026_09_24 https://www.youtube.com/watch?v=wggDhc2_QtE
+  ["Universal Table - The One Lord - with John Heers.m4a", "en", "2", "0.5"], # John Heers 2026_10_01 https://www.youtube.com/watch?v=AMKspLjIMQc
+  ["Universal Table - Hair of the Dog - with John Heers.m4a", "en", "2", "0.5"], # John Heers 2026_10_08 https://www.youtube.com/watch?v=VzBJcjdQ0fY 
+  ["Universal Table - Supra Sacrifice - with John Heers.m4a", "en", "2", "0.5"], # John Heers 2026_10_15 https://www.youtube.com/watch?v=F45c33OAA5c
+
+  ["Where are Gods - The Odyssey - with Jonathan Pageau.m4a", "en", "2", "0.5"], # Jonathan Pageau 2026_09_08 https://www.youtube.com/watch?v=q-Dl7RSJ9Rg
+  ["The_Collapse_of_The_World_War_II_Consensus_with_Jonathan_Pageau.m4a", "en", "2", "0.5"], #  # Jonathan Pageau 2026_09_09 https://www.youtube.com/watch?v=ilrLdw0C8DI
+  ["The Closed Sky - The Odyssey with Annie Crawford.m4a", "en", "2", "0.5"], # Annie Crawford 2026_09_16 https://www.youtube.com/watch?v=Ta6djxygAkQ
+  ["Identity_and_Values_with_Aram_Pakhchanian_and_Jonathan_Pageau.m4a", "en", "3", "0.5"], # Aram Pakhchanian and Jonathan_Pageau 2026_11_24 https://www.youtube.com/watch?v=mluTfllgfuk
+  ["Neutrality Studies - with Pascal Lottaz.m4a", "en", "2", "0.5"], # Pascal Lottaz 2026_12_13 https://www.youtube.com/watch?v=SlLZI60KzD0
+
 #  ["Павел_Щелин_и_Руслан_Сафаров_Война_без_пра.m4a", "ru", "2", "0.5"],  # safarov https://www.youtube.com/watch?v=oA5fQwG0cwM
 #  ["2026_12_29.mp4", "ru", "2", "0.5"], # golub https://t.me/common_sen/1006
 
