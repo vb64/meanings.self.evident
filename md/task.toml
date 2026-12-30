@@ -10,6 +10,9 @@ models = "models"
 
 # список файлов для обработки
 files = [
+#  ["Павел_Щелин_и_Руслан_Сафаров_Война_без_пра.m4a", "ru", "2", "0.5"],  # safarov https://www.youtube.com/watch?v=oA5fQwG0cwM
+#  ["2026_12_29.mp4", "ru", "2", "0.5"], # golub https://t.me/common_sen/1006
+
 # подкаст декабрь 2026
 #  ["mnogogreshnyi.mp3", "ru", "2", "0.5"],
 #  ["turetskyi-fortel.mp3", "ru", "2", "0.5"],
