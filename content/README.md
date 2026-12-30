@@ -32,6 +32,6 @@
 - [ ] 00/05 [Эфиры с Ю.Латыниной.](Latynina/README.md)
 - [ ] 00/04 [RTVI Новости.](rtvi/README.md)
 - [ ] 00/03 [Metametrica.](Metametrica/README.md)
-- [ ] 00/05 [Е.Голуб](Golub/README.md)
+- [ ] 00/06 [Е.Голуб](Golub/README.md)
 - [ ] 00/03 [Радио Аврора](Avrora/README.md)
 - [ ] 01/25 [Отдельные беседы.](Singles/README.md)
