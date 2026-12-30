@@ -36,4 +36,5 @@
 - [ ] 00/03 [Радио Аврора](Avrora/README.md)
 - [ ] 00/08 [Applied Demonology](AppliedDemonology/README.md)
 - [ ] 00/07 [Gnostic Civilization](GnosticCivilization/README.md)
+- [ ] 00/04 [Powers & Principalities](PowersPrincipalities/README.md)
 - [ ] 01/25 [Отдельные беседы.](Singles/README.md)
